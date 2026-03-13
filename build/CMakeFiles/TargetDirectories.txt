@@ -1,0 +1,3 @@
+/home/spaden/cmakecalc/build/CMakeFiles/calc.dir
+/home/spaden/cmakecalc/build/CMakeFiles/edit_cache.dir
+/home/spaden/cmakecalc/build/CMakeFiles/rebuild_cache.dir
