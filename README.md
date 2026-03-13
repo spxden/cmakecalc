@@ -1,0 +1,2 @@
+# cmakecalc
+cmake calc
